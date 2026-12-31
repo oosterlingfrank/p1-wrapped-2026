@@ -438,10 +438,10 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
 .drop{background:#fff;border-radius:7px;margin-top:6px;overflow:hidden;text-align:left;opacity:0;transform:translateY(-6px)}
 .slide.on .drop{animation:dropin .35s ease 2s forwards}
 @keyframes dropin{to{opacity:1;transform:none}}
-.p1hero .drop .dr{display:flex!important;flex-direction:row!important;justify-content:flex-start;text-align:left;align-items:center;gap:10px;padding:9px 12px;font:600 13px Inter,sans-serif;color:#1d1d1f;border-top:1px solid #eee;opacity:0}
+.p1hero .drop .dr{display:flex!important;flex-direction:row!important;justify-content:flex-start;text-align:left;align-items:center;padding-top:7px!important;padding-bottom:7px!important;gap:10px;padding:9px 12px;font:600 13px Inter,sans-serif;color:#1d1d1f;border-top:1px solid #eee;opacity:0}
 .p1hero .dr:first-child{border-top:0}.p1hero .dr.hi{background:#fff4ec}
 .p1hero .dr .dn{width:16px;flex:none;color:#f07c2e;font-weight:800}.p1hero .dr .dnm{flex:1}.p1hero .dr .dv{flex:none;font-weight:800;color:#f07c2e;font-variant-numeric:tabular-nums}
-.slide.on .dr{animation:fadein2 .3s ease forwards}.slide.on .dr:nth-child(1){animation-delay:2.2s}.slide.on .dr:nth-child(2){animation-delay:2.45s}.slide.on .dr:nth-child(3){animation-delay:2.7s}
+.slide.on .dr{animation:fadein2 .3s ease forwards}.slide.on .dr:nth-child(1){animation-delay:2.2s}.slide.on .dr:nth-child(2){animation-delay:2.45s}.slide.on .dr:nth-child(3){animation-delay:2.7s}.slide.on .dr:nth-child(4){animation-delay:2.95s}.slide.on .dr:nth-child(5){animation-delay:3.2s}
 @keyframes fadein2{to{opacity:1}}
 .slide.on.settled .sin .phd{opacity:0}.slide.on.settled .sin .typed{width:7ch}
 
@@ -509,16 +509,28 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
 .ost .huge{font-size:clamp(64px,104px,96px);line-height:1;font-variant-numeric:tabular-nums}
 .ost .t2{font-size:24px;margin-top:4px}
 .ost .osl{font:500 14px Inter,sans-serif;opacity:.8;margin-top:8px}
-.slide.on .ost.o1{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) .3s both,ostOut .4s ease-in 3s forwards}
-.slide.on .ost.o2{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) 3.4s both,ostOut .4s ease-in 6.1s forwards}
-.slide.on .ost.o3{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) 6.5s both}
+.slide.on .ost.o1{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) .3s both,ostOut .35s ease-in 2.45s forwards}
+.slide.on .ost.o2{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) 2.8s both,ostOut .35s ease-in 5.15s forwards}
+.slide.on .ost.o3{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) 5.5s both,ostOut .35s ease-in 7.85s forwards}
+.slide.on .ost.o4{animation:ostIn .45s cubic-bezier(.2,.8,.2,1) 8.2s both}
 @keyframes ostIn{from{opacity:0;transform:scale(.7);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes ostOut{to{opacity:0;transform:scale(1.25);filter:blur(6px)}}
 .slide.opener .oend{opacity:0}
-.slide.on .opener .oend,.slide.on.opener .oend{animation:fadein .6s ease 8.6s forwards}
+.slide.on .opener .oend,.slide.on.opener .oend{animation:fadein .6s ease 10.1s forwards}
+
+.pill{max-width:74%}
+.pill .p1mini{width:18px;height:18px;flex:none}.pill .logo{flex:none}
+.np{display:flex;align-items:center;gap:6px;min-width:0}
+.npeq{display:flex;gap:1.5px;align-items:flex-end;height:10px;flex:none}.npeq i{width:2px;height:3px;background:var(--lime);border-radius:1px;animation:eqb .9s ease-in-out infinite}
+.npeq i:nth-child(2){animation-delay:.25s}.npeq i:nth-child(3){animation-delay:.5s}
+#ph.paused .npeq i{animation-play-state:paused}
+.npt{overflow:hidden;white-space:nowrap;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.npt>span{display:inline-block;padding-right:8px}
+.npt>span.mq{animation:npmq 7s ease-in-out 1.2s infinite alternate}
+@keyframes npmq{0%,15%{transform:none}85%,100%{transform:translateX(var(--d))}}
 /* bottom chrome */
 .foot{position:absolute;bottom:22px;left:16px;right:16px;display:flex;align-items:center;justify-content:space-between;z-index:5}
-.next{font-size:10px;opacity:.7;display:flex;flex-direction:column;gap:4px}
+.next{font-size:11px;opacity:.75;display:flex;flex-direction:row;align-items:center;gap:6px}
 .share{background:#fff;color:#0b0b10;font:600 13px Inter,sans-serif;border:0;border-radius:99px;padding:11px 20px;cursor:pointer}
 .tap{position:absolute;top:60px;bottom:80px;width:35%;z-index:4;cursor:pointer}.tap.l{left:0}.tap.r{right:0;width:65%}
 .hint{font-size:12px;opacity:.85;margin-top:28px;animation:bob 1.4s ease-in-out infinite}
@@ -599,12 +611,13 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
     <div class="hint">👆 Tap to start · 🔊 sound on</div>
   </section>
   <!-- opener -->
-  <section class="slide opener" data-pill="2026 in numbers" data-dur="10500" data-audio="levels">
+  <section class="slide opener" data-pill="2026 in numbers" data-dur="12000" data-audio="levels">
     <div class="sub">Your 2026, by the numbers</div>
     <div class="ostage">
-      <div class="ost o1"><div class="h huge lime"><span data-count="164" data-cdelay="500" data-cdur="1300">0</span></div><div class="h t2 lime">organizers</div><div class="osl">clubs, venues and promoters we worked with</div></div>
-      <div class="ost o2"><div class="h huge sky"><span data-count="1565" data-cdelay="3600" data-cdur="1400">0</span></div><div class="h t2 sky">events</div><div class="osl">with at least one ticket sold</div></div>
-      <div class="ost o3"><div class="h huge pink"><span data-count="1434" data-cdelay="6700" data-cdur="1400">0</span></div><div class="h t2 pink">seating plans</div><div class="osl">stadiums and venues mapped, seat by seat</div></div>
+      <div class="ost o1"><div class="h huge lime"><span data-count="164" data-cdelay="500" data-cdur="1100">0</span></div><div class="h t2 lime">organizers</div><div class="osl">clubs, venues and promoters we worked with</div></div>
+      <div class="ost o2"><div class="h huge sky"><span data-count="1565" data-cdelay="3100" data-cdur="1200">0</span></div><div class="h t2 sky">events</div><div class="osl">we delivered experiences for</div></div>
+      <div class="ost o3"><div class="h huge pink"><span data-count="1434" data-cdelay="5800" data-cdur="1200">0</span></div><div class="h t2 pink">seating plans</div><div class="osl">stadiums and venues mapped, seat by seat</div></div>
+      <div class="ost o4"><div class="h huge coral" style="font-size:62px"><span data-count="438873" data-cdelay="8500" data-cdur="1400">0</span></div><div class="h t2 coral">bookkeeping entries</div><div class="osl">processed by Finance in our accounting system</div></div>
     </div>
     <div class="sub oend">That's a lot of work. Now, let's see how we got through it…</div>
   </section>
@@ -680,9 +693,9 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
   <section class="slide" data-pill="p1travel.com · 2026" data-dur="10900" data-audio="insomnia">
     <div class="sub">Your listening time</div>
     <div class="h t2 sky">Fans spent</div>
-    <div class="h huge sky" style="white-space:nowrap;font-size:clamp(48px,76px,76px)"><span data-count="72855">0</span></div>
+    <div class="h huge sky" style="white-space:nowrap;font-size:clamp(48px,76px,76px)"><span data-count="75124">0</span></div>
     <div class="h t2 sky">hours on our website</div>
-    <div class="clockcard"><span class="h">≈ 8.3 years</span> of browsing, non-stop, day and night</div>
+    <div class="clockcard"><span class="h">≈ 8.6 years</span> of browsing, non-stop, day and night</div>
     <div class="sub">Spread over more than 3.6 million visits.</div>
   </section>
   <!-- top searches -->
@@ -695,12 +708,14 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
       <div class="hs">Book your favourite event easily within a few steps. Fast, safe and secure!</div>
       <div class="sbox"><span class="sin"><span class="phd">Search for football clubs</span><span class="typed">arsenal</span><span class="caret"></span></span><span class="sbtn"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></svg></span></div>
       <div class="drop">
-        <div class="dr hi"><span class="dn">1</span><span class="dnm">Arsenal</span><span class="dv">9,089×</span></div>
-        <div class="dr"><span class="dn">2</span><span class="dnm">Liverpool</span><span class="dv">8,829×</span></div>
-        <div class="dr"><span class="dn">3</span><span class="dnm">Manchester United</span><span class="dv">6,371×</span></div>
+        <div class="dr hi"><span class="dn">1</span><span class="dnm">Arsenal</span><span class="dv">9,349×</span></div>
+        <div class="dr"><span class="dn">2</span><span class="dnm">Liverpool</span><span class="dv">9,237×</span></div>
+        <div class="dr"><span class="dn">3</span><span class="dnm">Manchester United</span><span class="dv">6,596×</span></div>
+        <div class="dr"><span class="dn">4</span><span class="dnm">West Ham</span><span class="dv">5,550×</span></div>
+        <div class="dr"><span class="dn">5</span><span class="dnm">Manchester City</span><span class="dv">4,588×</span></div>
       </div>
     </div>
-    <div class="sub">The Premier League ruled the search bar.</div>
+    <div class="sub">The Premier League ruled the search bar.<br>First F1 search? Monza, at #24 🏎️</div>
   </section>
   <!-- product dev -->
   <section class="slide" data-pill="Product Development" data-dur="8000" data-audio="built">
@@ -727,7 +742,8 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
   <!-- events by category -->
   <section class="slide" data-pill="Events sold · 2026" data-dur="10000" data-audio="gala">
     <div class="sub">Your top genre</div>
-    <div class="h t1 lime" style="margin:4px 0 14px">Football ⚽</div>
+    <div class="h t1 lime" style="margin:4px 0 6px">Football ⚽</div>
+    <div class="sub" style="margin:0 0 14px">Share of the 1,565 events we delivered experiences for, by sport</div>
     <div class="cats">
       <div class="cr"><div class="cl"><span class="h">Football ⚽</span><b class="h">77%</b></div><div class="cb"><i style="--w:77;background:#d4f75a"></i></div></div>
       <div class="cr"><div class="cl"><span class="h">Olympics 🏅</span><b class="h">7%</b></div><div class="cb"><i style="--w:7;background:#5ad8ff"></i></div></div>
@@ -842,7 +858,7 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
     <div class="presave">
       <div class="h" style="font-size:14px;margin-bottom:8px">Pre-saved for 2027</div>
       <div class="ps"><span class="tile">?</span><span class="tile">?</span><span class="tile">?</span></div>
-      <div class="sub" style="margin-top:8px">3 more releases already announced. Coming soon.</div>
+      <div class="sub" style="margin-top:8px">3 more releases already announced.<br><b style="white-space:nowrap">Coming soon.</b></div>
     </div>
   </section>
   <!-- 21 summary -->
@@ -875,7 +891,7 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
   </section>
 
   <div class="tap l" id="tl"></div><div class="tap r" id="tr"></div>
-  <div class="foot"><div class="next"><span>Next</span><span>↓</span></div><button class="share" id="share">Share this story</button></div>
+  <div class="foot"><div class="next"><span>✋</span><span>Hold to pause</span></div><button class="share" id="share">Share this story</button></div>
 </div></div>
 <script>
 (function(){const ph=document.getElementById('ph');const rot=document.getElementById('rotate');
@@ -889,14 +905,14 @@ html,body{height:100%;background:#050507;color:var(--ink);font-family:Inter,syst
 })();
 
 const S=[...document.querySelectorAll('.slide')],bars=document.getElementById('bars'),pill=document.getElementById('pill'),ph=document.getElementById('ph');
-const LOGO=pill.innerHTML;const P1MINI='<svg class="p1mini" viewBox="0 0 96 96" aria-label="P1"><defs><linearGradient id="p1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb340"/><stop offset="1" stop-color="#ff6b1a"/></linearGradient></defs><path fill-rule="evenodd" fill="url(#p1g)" d="M93.50 0.00 L88.75 0.00 L88.12 0.50 L86.50 0.88 L82.88 1.12 L79.62 1.75 L75.12 2.12 L72.25 2.75 L69.38 3.00 L68.38 3.50 L67.25 4.50 L66.62 6.12 L66.50 18.12 L67.12 20.50 L68.25 21.62 L69.25 22.00 L71.75 22.00 L75.50 21.50 L76.00 22.00 L76.12 22.62 L76.00 92.25 L76.25 93.50 L76.88 94.50 L78.12 95.38 L78.25 95.88 L93.12 95.88 L93.38 95.38 L94.75 94.25 L95.50 92.25 L95.50 3.50 L94.75 1.50 L93.62 0.50 Z M91.12 3.75 L91.88 4.38 L91.88 91.38 L91.38 92.00 L90.75 92.12 L80.62 92.12 L79.75 91.38 L79.88 18.12 L79.50 17.38 L71.12 18.38 L70.50 18.25 L70.12 17.88 L70.00 7.50 L70.50 6.75 L72.00 6.25 L77.38 5.75 L80.25 5.12 L84.75 4.75 L87.50 4.12 Z M41.50 0.00 L2.25 0.00 L2.00 0.62 L1.12 1.25 L0.25 2.50 L0.00 2.50 L0.00 38.00 L0.62 38.38 L1.62 39.88 L3.38 40.62 L16.50 40.62 L18.75 39.50 L19.62 37.62 L19.62 19.38 L20.00 19.00 L34.00 18.88 L34.62 19.12 L35.75 20.50 L35.75 44.25 L34.62 45.75 L34.00 46.00 L3.38 46.00 L2.75 46.12 L1.50 46.88 L0.62 48.25 L0.00 48.62 L0.00 93.12 L0.75 93.75 L1.12 94.50 L2.38 95.50 L2.50 95.88 L17.38 95.88 L17.50 95.50 L19.00 94.25 L19.62 92.88 L19.50 65.75 L20.00 65.00 L39.25 64.88 L44.62 63.75 L45.88 63.00 L46.88 62.75 L49.38 61.00 L51.75 58.50 L52.75 57.00 L53.75 54.88 L54.75 51.38 L55.00 48.88 L55.00 16.00 L54.75 13.50 L53.75 10.00 L53.00 8.75 L52.88 8.12 L50.75 5.12 L48.62 3.25 L46.88 2.12 L44.38 1.12 L42.38 0.75 Z M41.88 4.12 L44.62 5.12 L46.12 6.00 L47.88 7.50 L49.88 10.25 L51.00 13.75 L51.38 17.00 L51.38 48.00 L50.88 51.88 L49.88 54.62 L47.88 57.38 L46.12 58.88 L44.38 59.88 L41.25 60.88 L39.25 61.12 L16.25 61.25 L15.88 62.12 L16.00 91.38 L15.12 92.12 L4.38 92.00 L3.88 91.50 L3.88 50.38 L4.38 49.75 L34.12 49.75 L36.62 48.88 L38.75 46.62 L39.38 44.38 L39.38 20.50 L38.88 18.50 L38.12 17.38 L36.62 16.00 L34.62 15.25 L16.50 15.12 L16.12 15.38 L15.88 16.12 L15.88 36.50 L15.00 37.00 L4.38 36.88 L3.88 36.25 L3.88 4.25 L4.38 3.75 L39.00 3.75 Z"/></svg>';const DUR=6500;let i=0,t0=0,raf;let started=!!location.hash;if(started)ph.classList.add('go');function go(d){if(!started){started=true;ph.classList.add('go');show(0);return}show(i+d)}
+const LOGO=pill.innerHTML;const SONGS={"tiger": "Eye of the Tiger – Survivor", "levels": "Levels – Avicii", "shania": "Man! I Feel Like a Woman! – Shania Twain", "shop": "Boodschappenlied", "meatball": "La La La Gehaktbal", "daft": "Harder, Better, Faster, Stronger – Daft Punk", "formula": "Formula – Charlotte de Witte", "countdown": "The Final Countdown – Europe", "insomnia": "Insomnia – Faithless", "zombie": "Kernkraft 400 – Zombie Nation", "built": "We Built This City – Starship", "bluemonday": "Blue Monday '88 – New Order", "gala": "Freed from Desire – Gala", "ferrari": "Ferrari – James Hype & Miggy Dela Rosa", "intlove": "International Love – Pitbull ft. Chris Brown", "angel": "There Must Be an Angel – Eurythmics", "callonme": "Call on Me – Eric Prydz", "sky": "A Sky Full of Stars – Coldplay", "happy": "Happy – Pharrell Williams", "waka": "Waka Waka (This Time for Africa) – Shakira", "gold": "Gold – Spandau Ballet", "jordy": "Dur dur d'être bébé ! – Jordy", "champions": "We Are the Champions – Queen"};const P1MINI='<svg class="p1mini" viewBox="0 0 96 96" aria-label="P1"><defs><linearGradient id="p1g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb340"/><stop offset="1" stop-color="#ff6b1a"/></linearGradient></defs><path fill-rule="evenodd" fill="url(#p1g)" d="M93.50 0.00 L88.75 0.00 L88.12 0.50 L86.50 0.88 L82.88 1.12 L79.62 1.75 L75.12 2.12 L72.25 2.75 L69.38 3.00 L68.38 3.50 L67.25 4.50 L66.62 6.12 L66.50 18.12 L67.12 20.50 L68.25 21.62 L69.25 22.00 L71.75 22.00 L75.50 21.50 L76.00 22.00 L76.12 22.62 L76.00 92.25 L76.25 93.50 L76.88 94.50 L78.12 95.38 L78.25 95.88 L93.12 95.88 L93.38 95.38 L94.75 94.25 L95.50 92.25 L95.50 3.50 L94.75 1.50 L93.62 0.50 Z M91.12 3.75 L91.88 4.38 L91.88 91.38 L91.38 92.00 L90.75 92.12 L80.62 92.12 L79.75 91.38 L79.88 18.12 L79.50 17.38 L71.12 18.38 L70.50 18.25 L70.12 17.88 L70.00 7.50 L70.50 6.75 L72.00 6.25 L77.38 5.75 L80.25 5.12 L84.75 4.75 L87.50 4.12 Z M41.50 0.00 L2.25 0.00 L2.00 0.62 L1.12 1.25 L0.25 2.50 L0.00 2.50 L0.00 38.00 L0.62 38.38 L1.62 39.88 L3.38 40.62 L16.50 40.62 L18.75 39.50 L19.62 37.62 L19.62 19.38 L20.00 19.00 L34.00 18.88 L34.62 19.12 L35.75 20.50 L35.75 44.25 L34.62 45.75 L34.00 46.00 L3.38 46.00 L2.75 46.12 L1.50 46.88 L0.62 48.25 L0.00 48.62 L0.00 93.12 L0.75 93.75 L1.12 94.50 L2.38 95.50 L2.50 95.88 L17.38 95.88 L17.50 95.50 L19.00 94.25 L19.62 92.88 L19.50 65.75 L20.00 65.00 L39.25 64.88 L44.62 63.75 L45.88 63.00 L46.88 62.75 L49.38 61.00 L51.75 58.50 L52.75 57.00 L53.75 54.88 L54.75 51.38 L55.00 48.88 L55.00 16.00 L54.75 13.50 L53.75 10.00 L53.00 8.75 L52.88 8.12 L50.75 5.12 L48.62 3.25 L46.88 2.12 L44.38 1.12 L42.38 0.75 Z M41.88 4.12 L44.62 5.12 L46.12 6.00 L47.88 7.50 L49.88 10.25 L51.00 13.75 L51.38 17.00 L51.38 48.00 L50.88 51.88 L49.88 54.62 L47.88 57.38 L46.12 58.88 L44.38 59.88 L41.25 60.88 L39.25 61.12 L16.25 61.25 L15.88 62.12 L16.00 91.38 L15.12 92.12 L4.38 92.00 L3.88 91.50 L3.88 50.38 L4.38 49.75 L34.12 49.75 L36.62 48.88 L38.75 46.62 L39.38 44.38 L39.38 20.50 L38.88 18.50 L38.12 17.38 L36.62 16.00 L34.62 15.25 L16.50 15.12 L16.12 15.38 L15.88 16.12 L15.88 36.50 L15.00 37.00 L4.38 36.88 L3.88 36.25 L3.88 4.25 L4.38 3.75 L39.00 3.75 Z"/></svg>';const DUR=6500;let i=0,t0=0,raf;let started=!!location.hash;if(started)ph.classList.add('go');function go(d){if(!started){started=true;ph.classList.add('go');show(0);return}show(i+d)}
 S.forEach(()=>bars.insertAdjacentHTML('beforeend','<div class="bar"><i></i></div>'));
 const B=[...bars.querySelectorAll('i')];
 let ctimers=[];
 function count(el){const end=+el.dataset.count;if(!el.dataset.w){el.style.display='inline-block';el.textContent=end.toLocaleString('en-GB');el.dataset.w=el.offsetWidth;el.style.minWidth=el.dataset.w+'px';el.style.textAlign='center';el.style.fontVariantNumeric='tabular-nums'}el.textContent='0';ctimers.push(setTimeout(()=>{const st=Date.now();const cd=+el.dataset.cdur||1200;const iv=setInterval(()=>{const p=Math.min(1,(Date.now()-st)/cd),e=1-Math.pow(1-p,3);el.textContent=Math.round(end*e).toLocaleString('en-GB');if(p>=1)clearInterval(iv)},40);ctimers.push(iv)},+el.dataset.cdelay||900))}
 const TRMAP={'product dev':'pan','opener':'zoom','bridge warmup':'zoom','3':'pan','17 top artist':'tilt','brain fuel':'pan','19 paper twin with rolling roll':'push','bridge core':'zoom','website time':'pan','top searches':'push','browse book':'pan','events by category':'tilt','favourite routes':'pan','countries':'zoom','halo AI':'push','data questions':'pan','reviews':'tilt','happy clients':'pan','two cities':'push','records':'pan','newcomers':'tilt','21 summary':'zoom','outro':'zoom'};const SK=S.map(sl=>{let n=sl.previousSibling;while(n&&n.nodeType!==8)n=n.previousSibling;return n?n.nodeValue.trim():''});const FXC=document.getElementById('fx');function show(n){const prev=i;i=Math.max(0,Math.min(S.length-1,n));if(prev!==i){const fwd=i>prev;ph.dataset.dir=fwd?'f':'b';ph.dataset.tr=TRMAP[SK[fwd?i:prev]]||'pan';if(FXC){FXC.classList.remove('cam');void FXC.offsetWidth;FXC.classList.add('cam')}}if(prev!==i&&S[prev]){const ps=S[prev];ps.classList.remove('leaving');void ps.offsetWidth;ps.classList.add('leaving');setTimeout(()=>ps.classList.remove('leaving'),700)}S.forEach((s,k)=>{s.classList.toggle('on',k===i);s.classList.remove('settled')});if(typeof FX!=='undefined'){const f=(S[i].dataset.fx||'both,rainbow').split(',');FX.set(f[0],f[1])}clearTimeout(window._st);window._st=setTimeout(()=>S[i].classList.add('settled'),2200);B.forEach((b,k)=>b.style.width=k<i?'100%':'0');
   ph.classList.toggle('dim',S[i].classList.contains('dim'));ph.classList.toggle('icy',S[i].classList.contains('icy'));
-  const p=S[i].dataset.pill;pill.classList.toggle('bare',!p);pill.innerHTML=p?LOGO+'<span style="opacity:.5">·</span> '+p:(S[i].classList.contains('intro')?P1MINI:LOGO);
+  const sg=SONGS[S[i].dataset.audio];const p=S[i].dataset.pill;const lg=S[i].classList.contains('intro')?P1MINI:LOGO;if(sg){pill.classList.remove('bare');pill.innerHTML=lg+'<span class="np"><span class="npeq"><i></i><i></i><i></i></span><span class="npt"><span>'+sg.replace(/&/g,'&amp;')+'</span></span></span>';const t=pill.querySelector('.npt'),q=t.firstChild;requestAnimationFrame(()=>{const d=q.scrollWidth-t.clientWidth;if(d>4){q.style.setProperty('--d',-d+'px');q.classList.add('mq')}})}else{pill.classList.toggle('bare',!p);pill.innerHTML=p?LOGO+'<span style="opacity:.5">·</span> '+p:lg}
   ctimers.forEach(clearTimeout);ctimers.forEach(clearInterval);ctimers=[];S[i].querySelectorAll('[data-count]').forEach(count);if(S[i].querySelector('.flap'))setTimeout(()=>flapAll(S[i]),700);t0=performance.now();dispatchEvent(new Event('slidechange'))}
 let paused=false,pauseAt=0;function tick(n){if(!started){t0=n;raf=requestAnimationFrame(tick);return}if(paused){t0+=n-pauseAt;pauseAt=n;raf=requestAnimationFrame(tick);return}const p=Math.min(1,(n-t0)/(+S[i].dataset.dur||DUR));B[i].style.width=p*100+'%';if(p>=1&&i<S.length-1)show(i+1);raf=requestAnimationFrame(tick)}
 document.getElementById('tr').onclick=()=>go(1);document.getElementById('tl').onclick=()=>go(-1);
